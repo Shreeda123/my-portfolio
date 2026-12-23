@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreeda Karanth | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Shreeda<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <nav id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="badge">MCA Student • Cloud Security &amp; Data Enthusiast</p>
+      <h1>Hi, I'm <span class="highlight">Shreeda Karanth</span></h1>
+      <p class="subtitle">I build clean, secure web applications and explore cloud computing, cybersecurity, and data analytics.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am pursuing my <strong>Master of Computer Applications (MCA)</strong> at St Aloysius (Deemed to be University), Mangaluru. I enjoy turning ideas into practical digital projects and learning how modern cloud systems stay fast and secure.</p>
+          <p>Currently, I am building hands-on experience in cloud deployment, information security fundamentals, Python programming, and data analytics.</p>
+        </div>
+        <div class="about-card">
+          <h3>Quick Info</h3>
+          <ul>
+            <li><strong>Degree:</strong> MCA (2026–2028)</li>
+            <li><strong>Focus:</strong> Cloud Security, Web Dev &amp; Analytics</li>
+            <li><strong>Tools:</strong> GitHub, Vercel, Netlify, VS Code</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><h3>Web Development</h3><p>HTML5, CSS3, Responsive Design, JavaScript</p></div>
+        <div class="skill-card"><h3>Cloud &amp; Deployment</h3><p>GitHub Pages, Vercel, Netlify, HTTPS</p></div>
+        <div class="skill-card"><h3>Cyber Security</h3><p>Cryptography Basics, InfoSec, Cloud Security</p></div>
+        <div class="skill-card"><h3>Programming &amp; Data</h3><p>Python, SQL, Data Analysis, Spreadsheets</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card"><span class="tag">Web &amp; Cloud</span><h3>Launching Your First Website</h3><p>A responsive personal portfolio built with HTML, CSS, and JavaScript, deployed live on GitHub Pages.</p><a href="#home" class="project-link">Live Demo →</a></article>
+        <article class="project-card"><span class="tag">Data Analytics</span><h3>Descriptive Statistics Lab</h3><p>Analyzed real-world datasets (NYC taxi trips &amp; Netflix releases) to explore distributions and correlations.</p><a href="#contact" class="project-link">Request Details →</a></article>
+        <article class="project-card"><span class="tag">Cyber Security</span><h3>Cloud Security Quest Log</h3><p>Hands-on beginner track documenting cloud hosting comparisons, HTTPS deployment, and web performance.</p><a href="#contact" class="project-link">Request Details →</a></article>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" placeholder="Enter your name" required /></div>
+        <div class="form-group"><label for="email">Your Email</label><input type="email" id="email" placeholder="you@example.com" required /></div>
+        <div class="form-group"><label for="message">Message</label><textarea id="message" rows="4" placeholder="Write your message here..." required></textarea></div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  <footer class="footer"><div class="container"><p>© <span id="year"></span> Shreeda Karanth. Built with HTML, CSS &amp; JavaScript.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
